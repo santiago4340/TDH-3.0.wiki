@@ -5,7 +5,6 @@
 * Shift Key to run 
 * collider to catch enemies on contact
 * Third person camera
-* Jump removed
 
 ##  Enemy 1 (Mushrooms) (Added)
 * IA escape mechanic when detecting the player
