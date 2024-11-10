@@ -20,5 +20,6 @@
 
 ## Mechanics (Added)
 * Functional potion crafting system.
+* Functional potion shop sell system
 * Upgrade button for improving the potion shop.
 * Dash Mechanic for "Player"
